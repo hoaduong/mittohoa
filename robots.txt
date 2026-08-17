@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mittohoa.github.io/sitemap.xml
