@@ -1,4 +1,4 @@
-# Hòa — Developer Website V3
+# Hòa — Developer Website
 
 Premium bilingual (EN / VI) developer portfolio for GitHub Pages.
 
